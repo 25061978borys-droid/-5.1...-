@@ -1,0 +1,28 @@
+﻿  pch.cpp
+  UnitTest5.1.C.cpp
+D:\ООП (навчання)\№5.1.С\№5.1.С\Rational.h(28,32): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest5.1.C.cpp')
+  
+D:\ООП (навчання)\№5.1.С\№5.1.С\Rational.h(30,39): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest5.1.C.cpp')
+  
+D:\ООП (навчання)\№5.1.С\№5.1.С\Rational.h(36,26): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest5.1.C.cpp')
+  
+D:\ООП (навчання)\№5.1.С\№5.1.С\Rational.h(54,83): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest5.1.C.cpp')
+  
+D:\ООП (навчання)\№5.1.С\№5.1.С\Rational.cpp(22,42): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest5.1.C.cpp')
+  
+D:\ООП (навчання)\№5.1.С\№5.1.С\Rational.cpp(30,49): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest5.1.C.cpp')
+  
+D:\ООП (навчання)\№5.1.С\№5.1.С\Rational.cpp(54,36): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest5.1.C.cpp')
+  
+D:\ООП (навчання)\№5.1.С\№5.1.С\Rational.cpp(95,72): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest5.1.C.cpp')
+  
+     Creating library D:\ООП (навчання)\№5.1.С\№5.1.С\x64\Debug\UnitTest5.1.C.lib and object D:\ООП (навчання)\№5.1.С\№5.1.С\x64\Debug\UnitTest5.1.C.exp
+  UnitTest5.1.C.vcxproj -> D:\ООП (навчання)\№5.1.С\№5.1.С\x64\Debug\UnitTest5.1.C.dll
